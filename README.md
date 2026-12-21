@@ -132,7 +132,7 @@ These read an image or scan and write new slides from its content; they do not k
 
 - [CharXiv](https://github.com/princeton-nlp/CharXiv) - Chart understanding benchmark built from real charts in arXiv papers. Apache-2.0.
 - [OmniDocBench](https://github.com/opendatalab/OmniDocBench) - Benchmark for document parsing: text, layout, tables, formulas and reading order. Apache-2.0.
-- TODO: LayerUndo image-to-PPTX benchmark (repository not yet published).
+- [image-to-pptx-bench](https://github.com/itsyujay/image-to-pptx-bench) - 61 openly licensed slide images and scans with ground-truth text, scoring scripts and results for image-to-PPTX converters. Made by LayerUndo, which is one of the tools tested. MIT and CC-BY-4.0.
 
 ## Contributing
 
