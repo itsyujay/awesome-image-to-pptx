@@ -20,7 +20,6 @@ The maintainer also makes LayerUndo, which is listed under the same rules as eve
 - [PDF rendering](#pdf-rendering)
 - [Datasets](#datasets)
 - [Benchmarks](#benchmarks)
-- [Contributing](#contributing)
 
 ## Image and screenshot converters
 
