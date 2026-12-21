@@ -20,6 +20,7 @@ The maintainer also makes LayerUndo, which is listed under the same rules as eve
 - [PDF rendering](#pdf-rendering)
 - [Datasets](#datasets)
 - [Benchmarks](#benchmarks)
+- [Contributing](#contributing)
 
 ## Image and screenshot converters
 
@@ -134,8 +135,6 @@ These read an image or scan and write new slides from its content; they do not k
 - [OmniDocBench](https://github.com/opendatalab/OmniDocBench) - Benchmark for document parsing: text, layout, tables, formulas and reading order. Apache-2.0.
 - TODO: LayerUndo image-to-PPTX benchmark (repository not yet published).
 
-## License
-
-[CC0 1.0](LICENSE). To the extent possible under law, the contributors have waived all copyright and related rights to this list.
+## Contributing
 
 See [contributing.md](contributing.md) to add or fix an entry.
